@@ -1,0 +1,20 @@
+version: '3.8'
+
+services:
+  db:
+    image: postgres:14-alpine
+    container_name: treeplanterz_db
+    environment:
+      POSTGRES_USER: treeplanterz
+      POSTGRES_PASSWORD: Elminster123!Torgrim123!
+      POSTGRES_DB: treeplanterz
+    ports:
+      - "5433:5432"  # Expose on 5433 to avoid conflicts
+    volumes:
+      - treeplanterz_data:/var/lib/postgresql/data
+      - ./backend/src/database/schema.sql:/docker-entrypoint-initdb.d/01-schema.sql
+      - ./backend/src/database/seed-quotes.sql:/docker-entrypoint-initdb.d/02-seed.sql
+    restart: unless-stopped
+
+volumes:
+  treeplanterz_data:

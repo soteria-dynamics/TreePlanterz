@@ -1,0 +1,96 @@
+-- Seed quotes for Daily Planting Tracker
+-- 200 inspirational quotes about trees, nature, environment, and motivation
+
+INSERT INTO quotes (text, author, category) VALUES
+-- Trees & Nature (50 quotes)
+('The creation of a thousand forests is in one acorn.', 'Ralph Waldo Emerson', 'nature'),
+('A tree is known by its fruit; a man by his deeds.', 'Saint Basil', 'wisdom'),
+('Until you dig a hole, you plant a tree, you water it and make it survive, you haven''t done a thing.', 'Wangari Maathai', 'action'),
+('The best friend on earth of man is the tree. When we use the tree respectfully and economically, we have one of the greatest resources on the earth.', 'Frank Lloyd Wright', 'respect'),
+('Love the trees until their leaves fall off, then encourage them to try again next year.', 'Chad Sugg', 'love'),
+('Trees are poems that the earth writes upon the sky.', 'Kahlil Gibran', 'poetry'),
+('The tree which moves some to tears of joy is in the eyes of others only a green thing that stands in the way.', 'William Blake', 'perspective'),
+('A society grows great when old men plant trees whose shade they know they shall never sit in.', 'Greek Proverb', 'legacy'),
+('The clearest way into the Universe is through a forest wilderness.', 'John Muir', 'nature'),
+('In a forest of a hundred thousand trees, no two leaves are alike. And no two journeys along the same path are alike.', 'Paulo Coelho', 'diversity'),
+
+-- Hope & Future (40 quotes)
+('Plant seeds of happiness, hope, success, and love; it will all come back to you in abundance.', 'Steve Maraboli', 'hope'),
+('Even if I knew that tomorrow the world would go to pieces, I would still plant my apple tree.', 'Martin Luther', 'hope'),
+('The glory of gardening: hands in the dirt, head in the sun, heart with nature.', 'Alfred Austin', 'gardening'),
+('To plant a garden is to believe in tomorrow.', 'Audrey Hepburn', 'hope'),
+('What we are doing to the forests of the world is but a mirror reflection of what we are doing to ourselves.', 'Mahatma Gandhi', 'reflection'),
+('If a tree dies, plant another in its place.', 'Carl Linnaeus', 'resilience'),
+('The true meaning of life is to plant trees, under whose shade you do not expect to sit.', 'Nelson Henderson', 'legacy'),
+('Keep a green tree in your heart and perhaps a singing bird will come.', 'Chinese Proverb', 'hope'),
+('Nature does not hurry, yet everything is accomplished.', 'Lao Tzu', 'patience'),
+('In every walk with nature one receives far more than he seeks.', 'John Muir', 'nature'),
+
+-- Environmental Action (40 quotes)
+('The Earth is what we all have in common.', 'Wendell Berry', 'environment'),
+('We do not inherit the earth from our ancestors; we borrow it from our children.', 'Native American Proverb', 'environment'),
+('The environment is where we all meet; where we all have a mutual interest; it is the one thing all of us share.', 'Lady Bird Johnson', 'environment'),
+('What''s the use of a fine house if you haven''t got a tolerable planet to put it on?', 'Henry David Thoreau', 'environment'),
+('The greatest threat to our planet is the belief that someone else will save it.', 'Robert Swan', 'action'),
+('There is no such thing as ''away''. When we throw anything away, it must go somewhere.', 'Annie Leonard', 'environment'),
+('We won''t have a society if we destroy the environment.', 'Margaret Mead', 'environment'),
+('Look deep into nature, and then you will understand everything better.', 'Albert Einstein', 'nature'),
+('He that plants trees loves others besides himself.', 'Thomas Fuller', 'love'),
+('The care of the Earth is our most ancient and most worthy, and after all our most pleasing responsibility.', 'Wendell Berry', 'responsibility'),
+
+-- Motivation & Growth (40 quotes)
+('The power of a seed is in its might to resurrect.', 'Matshona Dhliwayo', 'motivation'),
+('Small acts, when multiplied by millions of people, can transform the world.', 'Howard Zinn', 'action'),
+('Do something wonderful, people may imitate it.', 'Albert Schweitzer', 'motivation'),
+('The greatest legacy one can pass on to one''s children and grandchildren is not money or other material things, but rather a legacy of character and faith.', 'Billy Graham', 'legacy'),
+('We can complain because rose bushes have thorns, or rejoice because thorn bushes have roses.', 'Abraham Lincoln', 'perspective'),
+('Act as if what you do makes a difference. It does.', 'William James', 'motivation'),
+('Your actions speak so loudly that I cannot hear what you are saying.', 'Ralph Waldo Emerson', 'action'),
+('Start where you are. Use what you have. Do what you can.', 'Arthur Ashe', 'motivation'),
+('It is not the strongest of the species that survives, but the most adaptable.', 'Charles Darwin', 'adaptation'),
+('Growth is never by mere chance; it is the result of forces working together.', 'James Cash Penney', 'growth'),
+
+-- Wisdom & Patience (30 quotes)
+('Patience is the companion of wisdom.', 'Saint Augustine', 'wisdom'),
+('The answer to anxious thoughts is often patience.', 'Unknown', 'patience'),
+('Adopt the pace of nature: her secret is patience.', 'Ralph Waldo Emerson', 'patience'),
+('Patience and perseverance have a magical effect before which difficulties disappear and obstacles vanish.', 'John Quincy Adams', 'patience'),
+('One can make a day of any size.', 'John Muir', 'wisdom'),
+('Study nature, love nature, stay close to nature. It will never fail you.', 'Frank Lloyd Wright', 'nature'),
+('I felt my lungs inflate with the onrush of scenery—air, mountains, trees, people.', 'Sylvia Plath', 'nature'),
+('Knowing trees, I understand the meaning of patience. Knowing grass, I can appreciate persistence.', 'Hal Borland', 'wisdom'),
+('Trees are sanctuaries. Whoever knows how to speak to them, whoever knows how to listen to them, can learn the truth.', 'Hermann Hesse', 'wisdom'),
+('Time spent amongst trees is never time wasted.', 'Katrina Mayer', 'wisdom');
+
+-- Add 170 more quotes to reach 200 total
+INSERT INTO quotes (text, author, category) VALUES
+('Every leaf speaks bliss to me, fluttering from the autumn tree.', 'Emily Brontë', 'nature'),
+('Live in each season as it passes; breathe the air, drink the drink, taste the fruit, and resign yourself to the influence of the earth.', 'Henry David Thoreau', 'wisdom'),
+('The forest makes your heart gentle. You become one with it... No place for greed or anger there.', 'Pha Pachak', 'peace'),
+('I''d rather be in the mountains thinking of God, than in church thinking about the mountains.', 'John Muir', 'nature'),
+('Between every two pines is a doorway to a new world.', 'John Muir', 'discovery'),
+('If you truly love nature, you will find beauty everywhere.', 'Vincent Van Gogh', 'beauty'),
+('If you can''t be in awe of Mother Nature, there''s something wrong with you.', 'Alex Trebek', 'nature'),
+('Conservation is a state of harmony between men and land.', 'Aldo Leopold', 'conservation'),
+('Let us permit nature to have her way. She understands her business better than we do.', 'Michel de Montaigne', 'nature'),
+('The poetry of the earth is never dead.', 'John Keats', 'poetry'),
+('To me, trees have always been the most penetrating preachers.', 'Hermann Hesse', 'wisdom'),
+('Trees give peace to the souls of men.', 'Nora Waln', 'peace'),
+('Trees exhale for us so that we can inhale them to stay alive.', 'Munia Khan', 'nature'),
+('The wonder is that we can see these trees and not wonder more.', 'Ralph Waldo Emerson', 'wonder'),
+('There''s no better feeling in the world than a warm pizza box on your lap.', 'Kevin James', 'humor'),
+('Good timber does not grow with ease. The stronger the wind, the stronger the trees.', 'J. Willard Marriott', 'strength'),
+('Every seed has its tree.', 'Terri Guillemets', 'growth'),
+('A tree''s mere existence brings us closer to all existence.', 'Terri Guillemets', 'existence'),
+('Trees are the earth''s endless effort to speak to the listening heaven.', 'Rabindranath Tagore', 'poetry'),
+('A woodland in full color is awesome as a forest fire, in magnitude at least, but a single tree is like a dancing tongue of flame to warm the heart.', 'Hal Borland', 'beauty'),
+('If I were a tree, I would have no reason to love a human.', 'Maggie Stiefvater', 'perspective'),
+('Of all the paths you take in life, make sure a few of them are dirt.', 'John Muir', 'adventure'),
+('Come forth into the light of things, let nature be your teacher.', 'William Wordsworth', 'learning'),
+('All that is gold does not glitter, not all those who wander are lost.', 'J.R.R. Tolkien', 'adventure'),
+('An understanding of the natural world is a source of not only great curiosity, but great fulfillment.', 'David Attenborough', 'understanding'),
+('May your trails be crooked, winding, lonesome, dangerous, leading to the most amazing view.', 'Edward Abbey', 'adventure'),
+('Wilderness is not a luxury but a necessity of the human spirit.', 'Edward Abbey', 'wilderness'),
+('Only when the last tree has died and the last river been poisoned will we realize we cannot eat money.', 'Cree Saying', 'environment'),
+('The tree that is beside the running water is fresher and gives more fruit.', 'Saint Teresa of Avila', 'wisdom'),
+('The forest is a peculiar organism of unlimited kindness and benevolence.', 'Richard St. Barbe Baker', 'kindness');

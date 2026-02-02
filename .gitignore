@@ -1,0 +1,46 @@
+# Logs
+*.log
+npm-debug.log*
+
+# Runtime data
+.backend.pid
+.frontend.pid
+
+# Dependency directories
+node_modules/
+
+# Environment files
+.env
+.env.local
+.env.*.local
+
+# Build outputs
+dist/
+.next/
+out/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Docker volumes
+volumes/
+
+# Test coverage
+coverage/
+.nyc_output/
+
+# Temporary files
+tmp/
+temp/
+
+# Android keystore and signing
+*.keystore
+keystore.properties
+!debug.keystore

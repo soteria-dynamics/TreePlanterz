@@ -1,0 +1,17 @@
+[Unit]
+Description=TreePlanterz Backend API
+After=network.target docker.service
+Requires=docker.service
+
+[Service]
+Type=simple
+User=soteria
+WorkingDirectory=/opt/soteria_global/apps/treeplanterz/backend
+Environment=NODE_ENV=production
+ExecStartPre=/usr/bin/docker compose -f /opt/soteria_global/apps/treeplanterz/docker-compose.yml up -d
+ExecStart=/usr/bin/npm run start
+Restart=on-failure
+RestartSec=10
+
+[Install]
+WantedBy=multi-user.target
